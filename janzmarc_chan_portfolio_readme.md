@@ -25,7 +25,7 @@ My personal brand pairs steady, fortress-style reliability ("Fortress Solutions"
 
 ## About Me: The Aspiring Tech Professional
 
-Before moving into tech, I spent seven years as a project coordinator in construction and three years running a property development and management business (including seven years of project management and two years of business management experience noted in my self-introduction). Starting at age 29 gave me grit, full-cycle coordination, calm focus under pressure, and a habit of finishing what I start.
+Before moving into tech, I spent seven years as a project coordinator in construction and three years running a property development and management business. Starting at age 29 gave me grit, full-cycle coordination, calm focus under pressure, and a habit of finishing what I start.
 
 From my IR001 Strengths Map, Big Five profile, VIA character strengths, learning style check, and Self-Development Plan 2, I learn best visually through diagrams, color-coding, layouts, concrete examples, and live demos. As I grow toward Game Design, Game Development, and Game UI Design, I am working on staying patient, leading with empathy, and adding time buffers before deadlines.
 
